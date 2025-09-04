@@ -1,0 +1,12 @@
+GC content: 56.41%
+Codon usage: ('ATG', 2)
+Codon usage: ('GCC', 2)
+Codon usage: ('ATT', 1)
+Codon usage: ('GTA', 1)
+Codon usage: ('GGC', 1)
+Codon usage: ('CGC', 1)
+Codon usage: ('TGA', 1)
+Codon usage: ('AAG', 1)
+Codon usage: ('GGT', 1)
+Codon usage: ('CGA', 1)
+Codon usage: ('TAG', 1)
